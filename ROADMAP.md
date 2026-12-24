@@ -1,4 +1,4 @@
-# u64_chat_buddy roadmap
+# chat-buddy roadmap
 
 ## Now
 

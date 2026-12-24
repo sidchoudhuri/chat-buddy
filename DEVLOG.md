@@ -1,4 +1,4 @@
-# u64_chat_buddy devlog
+# chat-buddy devlog
 
 ## 2026-11-21 - Chat Buddy 1.0.3
 

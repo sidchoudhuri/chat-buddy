@@ -84,7 +84,7 @@
   "license": "GPL-3.0-or-later",
   "repository": {
     "type": "git",
-    "url": "https://github.com/sidchoudhuri/u64_chat_buddy"
+    "url": "https://github.com/sidchoudhuri/chat-buddy"
   },
   "overrides": {
     "minimatch@>=7.0.0 <11.0.1": "^11.0.9"
