@@ -284,7 +284,7 @@ function buildMenu() {
     { role: 'windowMenu' },
     { role: 'help', submenu: [
       ...(MAC ? [] : [about, updateItem]),
-      { label: 'Chat Buddy on GitHub', click: () => shell.openExternal('https://github.com/sidchoudhuri/u64_chat_buddy') },
+      { label: 'Chat Buddy on GitHub', click: () => shell.openExternal('https://github.com/sidchoudhuri/chat-buddy') },
       { label: 'Releases', click: () => shell.openExternal('https://github.com/sidchoudhuri/chat-buddy-releases/releases') },
     ] },
   ]));
